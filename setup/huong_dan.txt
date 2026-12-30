@@ -1,0 +1,11 @@
+Cài đặt (cần Python 3), mở terminal trong thư mục scr:
+pip install flask ultralytics gtts opencv-python cryptography pygame
+
+Tạo cơ sở dữ liệu lần đầu (sẽ xóa dữ liệu cũ nếu đã có):
+python thiet_ke\tao_csdl.py
+
+Chạy máy chủ:
+python server_demo.py
+
+Điện thoại cùng Wi-Fi, mở địa chỉ https hiện trên terminal,
+chấp nhận chứng chỉ, bấm Bắt đầu.
